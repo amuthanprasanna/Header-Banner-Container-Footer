@@ -1,0 +1,328 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background-color: #d6eaf8;
+}
+
+header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 10px 20px;
+    background-color: #154360;
+    border-radius: 12px;
+    margin: 10px;
+}
+
+.logo img {
+    height: 60px;
+    transition: transform 0.3s ease;
+}
+.logo img:hover {
+    transform: scale(1.2);
+}
+
+.nav a {
+    margin: 0 12px;
+    text-decoration: none;
+    font-size: 19px;
+    color: #68f9a4;
+    font-weight: bold;
+}
+
+.search input[type="text"] {
+    padding: 8px;
+    width: 80%;
+}
+
+.auth button {
+    margin-left: 10px;
+    padding: 8px 23px;
+    background-color: #28a745;
+    color: white;
+    font-size: 16px;
+    border: none;
+    border-radius: 4px;
+    cursor: pointer;
+}
+.auth button:hover {
+    opacity: 0.9;
+}
+
+.banner {
+    background-image: url("Banner F.jpg"); /* make sure file name matches exactly */
+    background-size: cover;
+    background-position: center;
+    height: 400px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+    color: #ffffff;
+}
+.banner-content {
+    max-width: 800px;
+    padding: 20px;
+}
+.banner-content h1 {
+    font-size: 66px;
+    margin-bottom: 15px;
+}
+.banner-content p {
+    font-size: 28px;
+    margin: 0;
+}
+
+.parent-container {
+    background-color: #f0f8ff; 
+    padding: 20px;
+    text-align: center;
+}
+.parent-container h2 {
+    color: #000000; 
+    margin-bottom: 10px;
+    font-size: 38px;
+}
+.parent-container > p {
+    color: #000000;
+    margin-bottom: 20px;
+    font-size: 26px;
+}
+.child-containers {
+    display: flex;
+    justify-content: space-around;
+    flex-wrap: wrap;
+    gap: 20px;
+}
+.child {
+    background-color: #ffffff;
+    border: 2px solid #2c3e50; /* dark border */
+    border-radius: 10px;       /* rounded corners */
+    width: 180px;
+    padding: 15px;
+    box-shadow: 2px 2px 8px rgba(0,0,0,0.1);
+    transition: transform 0.3s ease;
+    margin: 10px;
+    text-align: center;
+}
+.child:hover {
+    transform: scale(1.05);
+}
+.child h3 {
+    color: green;
+    margin-bottom: 8px;
+    font-size: 22px;
+}
+.child p {
+    color: #1a5276; /* blue shade */
+    font-size: 17px;
+}
+
+.demat-tagline {
+    text-align: center;
+    margin: 40px 0;
+    font-size: 38px;
+    color: #00562b;
+}
+
+.demat-section {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #000000;
+    padding: 20px;
+    margin: 40px 0;
+    border: 2px solid #2c3e50;
+    border-radius: 10px;
+}
+.demat-box {
+    flex: 1;
+    padding: 15px;
+    margin: 0 10px;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-size: 16px;
+    font-weight: bold;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.demat-left {
+    background-color: #4caf50; /* green */
+    color: #fff;
+}
+.demat-right {
+    background-color: #2196f3; /* blue */
+    color: #fff;
+}
+.demat-box:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+.demat-middle {
+    flex: 2;
+    padding: 0 20px;
+    text-align: center;
+    color: #ffffff;
+    font-size: 19px;
+}
+
+.pro-section {
+    text-align: center;
+    margin: 40px 0;
+}
+.pro-section h2 {
+    color: #00274f;    
+    margin-bottom: 20px;
+}
+.pro-buttons {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+.pro-buttons button {
+    background-color: #2c3e50; 
+    color: #ffffff;            
+    border: none;
+    border-radius: 8px;
+    padding: 12px 20px;
+    font-size: 16px;
+    cursor: pointer;
+    transition: background-color 0.3s ease, transform 0.2s ease;
+}
+.pro-buttons button:hover {
+    background-color: #1a252f; 
+    transform: scale(1.05);
+}
+
+.footer {
+    background-color: #2c3e50; 
+    color: #fff;
+    padding: 30px;
+    display: flex;
+    justify-content: flex-start;
+    align-items: flex-start;
+}
+.footer-left {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+.footer-logo {
+    width: 120px;
+    height: auto;
+}
+.footer-left strong {
+    font-size: 16px;
+    color: #f1f1f1;
+}
+.store-buttons {
+    display: flex;
+    gap: 15px;
+}
+.store-buttons button {
+    border: none;
+    border-radius: 6px;
+    padding: 10px 15px;
+    font-size: 14px;
+    cursor: pointer;
+    transition: transform 0.2s ease, opacity 0.3s ease;
+}
+.store-buttons button:hover {
+    transform: scale(1.05);
+    opacity: 0.9;
+}
+.app-store {
+    background-color: #000; 
+    color: #fff;
+}
+.google-play {
+    background-color: #000000; 
+    color: #fff;
+}
+.footer-address, .footer-contact, .footer-rights {
+    font-size: 17px;
+    line-height: 0.8;
+}
+@media (max-width: 1024px) {
+    header {
+        flex-direction: column;
+        align-items: flex-start;
+    }
+    .nav {
+        margin-top: 10px;
+    }
+    .child-containers {
+        justify-content: center;
+    }
+    .child {
+        width: 45%;
+    }
+    .pro-buttons {
+        flex-direction: column;
+        gap: 15px;
+    }
+}
+@media (max-width: 768px) {
+    .banner-content h1 {
+        font-size: 42px;
+    }
+    .banner-content p {
+        font-size: 20px;
+    }
+    .child {
+        width: 100%;
+    }
+    .demat-section {
+        flex-direction: column;
+        text-align: center;
+    }
+    .demat-box, .demat-middle {
+        flex: unset;
+        width: 100%;
+        margin: 10px 0;
+    }
+    .pro-buttons button {
+        width: 80%;
+        margin: 0 auto;
+    }
+}
+@media (max-width: 479px) {
+    header {
+        flex-direction: column;
+        text-align: center;
+    }
+    .nav a {
+        display: block;
+        margin: 8px 0;
+    }
+    .search input[type="text"] {
+        width: 100%;
+    }
+    .auth {
+        margin-top: 10px;
+    }
+    .banner {
+        height: 250px;
+    }
+    .banner-content h1 {
+        font-size: 28px;
+    }
+    .banner-content p {
+        font-size: 16px;
+    }
+    .child {
+        width: 100%;
+        margin: 10px 0;
+    }
+    .pro-buttons button {
+        width: 100%;
+    }
+    .footer {
+        flex-direction: column;
+        align-items: center;
+        text-align: center;
+    }
+    .footer-logo {
+        width: 100px;
+    }
+}
